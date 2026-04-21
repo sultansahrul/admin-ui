@@ -14,7 +14,7 @@ function Exercise() {
           name="Sultan"
           email="sultan@gmail.com"
           city="Semarang" 
-          address="Jl. Kebangsaan No. 123"
+          address="Jl. Sadewa No. 123"
           />
           <UserCard
            name="Sahrul" 

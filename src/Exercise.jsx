@@ -1,33 +1,24 @@
 import React from "react";
-import UserCard from "./UserCard";
+import PostCard from "./PostCard";
+import { postsData } from "../public/postsData.js";
 
 function Exercise() {
-
   return (
     <>
       <div className="min-h-screen bg-gray-100 p-6">
-        <h1 className="text-3xl font-bold text-center mb-6 text-blue-700">
-          User Cards
+        <h1 className="text-2xl font-bold text-center mb-6 text-special-red2">
+          Post Cards
         </h1>
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
-          <UserCard 
-          name="Sultan"
-          email="sultan@gmail.com"
-          city="Semarang" 
-          address="Jl. Sadewa No. 123"
-          />
-          <UserCard
-           name="Sahrul" 
-           email="sahrul@gmail.com"
-           city="Semarang" 
-           address="Jl. A. Yani No. 456"
-           />
-          <UserCard 
-          name="Abdullah" 
-          email="abdullah@gmail.com" 
-          city="Jakarta"
-          address="Jl. Nakula No. 789"
-          />
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6 gap-6 w-full mx-auto">
+          {postsData.map((post) => (
+            <PostCard 
+              key={post.id}
+              id={post.id}
+              userId={post.userId}
+              title={post.title}
+              body={post.body}
+            />
+          ))}
         </div>
       </div>
     </>
